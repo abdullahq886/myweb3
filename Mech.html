@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+    <title>Mechanic Services | ZimSafeAuto</title>
+    <link rel="stylesheet" href="Mech.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- MOBILE MENU OVERLAY -->
+    <div class="mobile-menu-overlay" id="mobileOverlay">
+        <button class="close-menu" id="closeMenu">&times;</button>
+        <nav class="mobile-nav">
+            <a href="index.html">Home</a>
+            <a href="security.html">Security</a>
+            <a href="verified-cars.html">Verified Cars</a>
+            <a href="Mech.html" class="active">Mechanics</a>
+            <a href="diaspora.html">Diaspora</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </div>
+
+    <!-- STICKY HEADER -->
+    <header class="header">
+        <div class="container nav-container">
+            <div class="logo">
+                <a href="index.html">🛡️ ZimSafe<span>Auto</span></a>
+            </div>
+            
+
+            
+            <nav class="nav-links" id="navLinks">
+                <a href="index.html" class="active">Home</a>
+                <a href="Browse.html">Browse Cars</a>
+                <a href="Carl.html">Car Listing Details</a>
+                <div class="dropdown">
+  <a href="services.html" class="drop-link">Services ▾</a>
+
+  <div class="dropdown-menu">
+    <a href="Tow.html">Towing Services</a>
+    <a href="Mech.html">Mechanic Services</a>
+    <a href="Car.html">Car Rental Services</a>
+   
+  </div>
+</div>
+
+                <a href="Dias.html">Diaspora</a>
+                <a href="Trust.html">Trust and Safety</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button id="themeToggle" class="theme-btn">🌙</button>
+                
+                <div class="auth-buttons">
+                    <a href="Login.html" class="btn-text">Login</a>
+                    <a href="Reg.html" class="btn-primary">Sell Car</a>
+                </div>
+                <!-- Mobile Toggle -->
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- HERO (Responsive Text) -->
+        <section class="hero">
+            <div class="container text-center">
+                <span class="vetted-badge">🛡️ Roy's Security Vetted</span>
+                <h1>Hire a Professional <span class="highlight">Mechanic</span></h1>
+                <p>100-Point inspections for Diaspora & Local buyers.</p>
+            </div>
+        </section>
+
+        <!-- FILTERS (Stacks on Mobile) -->
+        <section class="container filter-container">
+            <div class="filter-card">
+                <form class="filter-grid">
+                    <div class="f-group">
+                        <label>City</label>
+                        <select><option>Harare</option><option>Bulawayo</option></select>
+                    </div>
+                    <div class="f-group">
+                        <label>Specialty</label>
+                        <select><option>Inspection</option><option>Repair</option></select>
+                    </div>
+                    <button type="button" class="btn-primary">Find Mechanic</button>
+                </form>
+            </div>
+        </section>
+
+        <!-- MECHANIC GRID (1 Col Mobile, 3 Col Desktop) -->
+       <br><br> <section class="container section-padding">
+            <div class="mech-grid">
+                <!-- Card --><br><br>
+                <div class="mech-card">
+                    <div class="card-header"><br><br>
+                        <span class="v-tag">Verified</span>
+                       <img 
+  src="https://media.licdn.com/dms/image/D4D22AQG-pjre6fkEXg/feedshare-shrink_2048_1536/0/1683974866088?e=2147483647&v=beta&t=oiUZ2wxTI1paXkgtHQ6D7fh8E7-ruzLHR556BnWucR4" 
+  alt="Mechanic" 
+  class="responsive-img">
+
+                    </div>
+                    <div class="card-content">
+                        <h3>Tinashe Murwira</h3>
+                        <p>Toyota Specialist</p>
+                        <button class="btn-blue-outline">Book Now</button>
+                    </div>
+                </div>
+                <!-- Repeat for more cards -->
+            </div>
+        </section>
+
+        <!-- TABLE (Horizontal Scroll for Mobile) -->
+        <section class="container section-padding"><br><br>
+            <h2 class="text-center">Why ZimSafeAuto?</h2>
+            <div class="table-responsive">
+                <table class="pro-table">
+                    <thead>
+                        <tr>
+                            <th>Service</th>
+                            <th>ZimSafeAuto</th>
+                            <th>Local Markets</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>ID Checked</td>
+                            <td class="yes">Yes</td>
+                            <td class="no">No</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+    <br><br>
+
+     <!-- PROFESSIONAL FOOTER -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col about">
+                <div class="logo">🛡️ ZimSafe<span>Auto</span></div>
+                <p>The safest marketplace for cars in Zimbabwe. Built on trust, security, and verification.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="Browse.html">Security</a></li>
+                    <li><a href="services.html">Services</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <ul>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+               <h4>Diaspora</h4>
+                <ul>
+                    <li><a href="Reg.html">Book Now</a></li>
+                    <li><a href="contact.html">Contact via Platform</a></li>
+                     <li><a href="Mech.html">Mechanics</a></li>
+                    <li><a href="Tow.html">Towing</a></li>
+                     <li><a href="Car.html">Car Rental</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 ZimSafeAuto. Private Investigation License #4402.</p>
+        </div>
+    </footer>
+
+    <script src="Mech.js"></script>
+</body>
+</html>

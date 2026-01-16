@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seller Portal | ZimSafeAuto Security</title>
+    <link rel="stylesheet" href="Sell.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="dashboard-wrapper">
+        <!-- SIDEBAR -->
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-brand">
+                🛡️ ZimSafe<span>Auto</span>
+            </div>
+            <nav class="sidebar-menu">
+                <button class="menu-link active" data-tab="overview">📊 Dashboard Overview</button>
+                <button class="menu-link" data-tab="my-cars">🚗 My Car Listings</button>
+                <button class="menu-link" data-tab="add-car">➕ Add New Car</button>
+                <button class="menu-link" data-tab="verification">🛡️ ID & Document Upload</button>
+                <button class="menu-link" data-tab="payments">💳 Payments & Billing</button>
+                <button class="menu-link" data-tab="messages">💬 Buyer Messages <span class="notif-dot">2</span></button>
+                <button class="menu-link" data-tab="reviews">🌟 Ratings & Reviews</button>
+                <button class="menu-link" data-tab="profile">👤 Profile & Security</button>
+            </nav>
+            <div class="sidebar-bottom">
+                <p>License #4402</p>
+                <a href="index.html" class="logout-link">Logout</a>
+            </div>
+        </aside>
+
+        <!-- MAIN CONTENT -->
+        <main class="content-area">
+            <!-- Top Header -->
+            <header class="content-header">
+                <div class="header-left">
+                    <button id="mobileToggle" class="mobile-only">☰</button>
+                    <h2 id="tabTitle">Dashboard Overview</h2>
+                </div>
+                <div class="header-right">
+                    <button id="themeToggle" class="theme-btn">🌙</button>
+                    <div class="verification-status verified">
+                        <span>🛡️ ID Verified</span>
+                    </div>
+                </div>
+            </header>
+
+            <!-- T1: OVERVIEW -->
+            <div id="overview" class="tab-pane active">
+                <div class="stats-row">
+                    <div class="stat-card"><h3>Live Ads</h3><p>04</p></div>
+                    <div class="stat-card"><h3>Total Views</h3><p>1,240</p></div>
+                    <div class="stat-card"><h3>Buyer Leads</h3><p>18</p></div>
+                    <div class="stat-card security"><h3>Trust Score</h3><p>98%</p></div>
+                </div>
+                <div class="dashboard-news">
+                    <h3>🛡️ Roy's Security Alert</h3>
+                    <p>Always verify the buyer's ID before meeting at a Safe Zone. Check out current common scams in Harare <a href="#">here</a>.</p>
+                </div>
+            </div>
+
+            <!-- T2: ADD NEW CAR (Multi-step UI) -->
+            <div id="add-car" class="tab-pane">
+                <div class="form-container card">
+                    <h3>List a New Vehicle</h3>
+                    <form class="pro-form">
+                        <div class="form-grid">
+                            <div class="input-group"><label>Make</label><input type="text" placeholder="e.g. Toyota"></div>
+                            <div class="input-group"><label>Model</label><input type="text" placeholder="e.g. Hilux GD6"></div>
+                            <div class="input-group"><label>Year</label><input type="number" placeholder="2021"></div>
+                            <div class="input-group"><label>Price (USD)</label><input type="number" placeholder="35000"></div>
+                        </div>
+                        <label>Vehicle Description</label>
+                        <textarea rows="4" placeholder="Describe condition, service history..."></textarea>
+                        <div class="upload-zone">
+                            <span>📸 Click to upload 5+ High Quality Photos</span>
+                        </div>
+                        <button type="button" class="btn-primary" onclick="switchTab('payments')">Save & Proceed to Payment</button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- T3: VERIFICATION (ID & Docs) -->
+            <div id="verification" class="tab-pane">
+                <div class="verification-grid">
+                    <div class="v-card card">
+                        <h3>1. Personal Identity</h3>
+                        <p>Upload National ID or Passport.</p>
+                        <div class="doc-upload-box">ID Front & Back</div>
+                        <span class="status-tag success">Verified ✅</span>
+                    </div>
+                    <div class="v-card card">
+                        <h3>2. Vehicle Ownership</h3>
+                        <p>Upload Registration Book (Logbook).</p>
+                        <div class="doc-upload-box">Clear Photo of Pages</div>
+                        <span class="status-tag warning">Pending Audit...</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- T4: PAYMENTS (PayNow / Visa) -->
+            <div id="payments" class="tab-pane">
+                <div class="card payment-card">
+                    <h3>Activate Your Listings</h3>
+                    <p>Choose your listing type to go live on the marketplace.</p>
+                    <div class="payment-options">
+                        <div class="pay-tier">
+                            <h4>Small Cars / Sedans</h4>
+                            <span class="price">$10</span>
+                            <button class="btn-paynow">Pay via PayNow</button>
+                        </div>
+                        <div class="pay-tier featured">
+                            <h4>Trucks / SUVs / Heavy</h4>
+                            <span class="price">$20</span>
+                            <button class="btn-visa">Pay via Visa/Mastercard</button>
+                        </div>
+                    </div>
+                    <p class="payment-footer">🛡️ Payments are secured via bank-level encryption.</p>
+                </div>
+            </div>
+
+            <!-- T5: MY LISTINGS -->
+            <div id="my-cars" class="tab-pane">
+                <table class="listing-table card">
+                    <thead>
+                        <tr>
+                            <th>Vehicle</th>
+                            <th>Status</th>
+                            <th>Views</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Toyota Hilux 2021</td>
+                            <td><span class="badge success">Live</span></td>
+                            <td>450</td>
+                            <td><button class="btn-edit">Edit</button></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </main>
+    </div>
+
+    <script src="Sell.js"></script>
+</body>
+</html>

@@ -1,0 +1,297 @@
+
+<html lang="en" data-theme="light">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | ZimSafeAuto - Zimbabwe's Secure Car Marketplace</title>
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body class="dark-theme">
+
+
+    <!-- STICKY HEADER -->
+    <header class="header">
+        <div class="container nav-container">
+            <div class="logo">
+                <a href="index.html">🛡️ ZimSafe<span>Auto</span></a>
+            </div>
+            
+
+            
+            <nav class="nav-links" id="navLinks">
+                <a href="index.html" class="active">Home</a>
+                <a href="Browse.html">Browse Cars</a>
+                <a href="Carl.html">Car Listing Details</a>
+                <div class="dropdown">
+  <a href="services.html" class="drop-link">Services ▾</a>
+
+  <div class="dropdown-menu">
+    <a href="Tow.html">Towing Services</a>
+    <a href="Mech.html">Mechanic Services</a>
+    <a href="Car.html">Car Rental Services</a>
+   
+  </div>
+</div>
+
+                <a href="Dias.html">Diaspora</a>
+                <a href="Trust.html">Trust and Safety</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button id="themeToggle" class="theme-btn">🌙</button>
+                
+                <div class="auth-buttons">
+                    <a href="Login.html" class="btn-text">Login</a>
+                    <a href="Reg.html" class="btn-primary">Sell Car</a>
+                </div>
+                <!-- Mobile Toggle -->
+            </div>
+        </div>
+    </header>
+
+    <main id="home">
+        <!-- HERO SECTION -->
+        <section class="hero">
+            <div class="container hero-grid">
+                <div class="hero-text">
+                    <span class="badge">Verified by Roy's Security Team</span>
+                    <h1>Buy Your Next Car with <span class="highlight">Total Peace of Mind.</span></h1>
+                    <p>Zimbabwe's only marketplace where every seller is ID-verified and every logbook is checked by private investigators.</p>
+                    <div class="hero-stats">
+                        <div class="stat-box"><strong>1k+</strong><span>Cars</span></div>
+                        <div class="stat-box"><strong>500+</strong><span>Verified Sellers</span></div>
+                        <div class="stat-box"><strong>100%</strong><span>Safe</span></div>
+                    </div>
+                </div>
+
+                <!-- SEARCH COMPONENT (BE FORWARD STYLE) -->
+                <div class="search-card">
+                    <div class="search-header">
+                        <button class="tab active">Buy</button>
+                        <button class="tab">Rent</button>
+                    </div>
+                    <form class="search-form">
+                        <div class="field">
+                            <label>Make</label>
+                            <select><option>Select Make</option><option>Toyota</option><option>Nissan</option></select>
+                        </div>
+                        <div class="field">
+                            <label>Price Range (USD)</label>
+                            <select><option>Any Price</option><option>$0 - $5,000</option><option>$5,000+</option></select>
+                        </div>
+                        <div class="field">
+                            <label>City</label>
+                            <select><option>Harare</option><option>Bulawayo</option></select>
+                        </div>
+                        <button type="submit" class="btn-search">Search Inventory</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- TRUST PILLARS -->
+        <section class="features" id="features">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Why ZimSafeAuto is Different</h2>
+                    <p>We solve the problems of Facebook Marketplace scams.</p>
+                </div>
+                <div class="feature-grid">
+                    <div class="f-card">
+                        <div class="f-icon">🆔</div>
+                        <h3>ID Verification</h3>
+                        <p>We check every seller's National ID before they can list.</p>
+                    </div>
+                    <div class="f-card">
+                        <div class="f-icon">📄</div>
+                        <h3>Logbook Audit</h3>
+                        <p>Our team verifies registration books with official records.</p>
+                    </div>
+                    <div class="f-card">
+                        <div class="f-icon">🛡️</div>
+                        <h3>Safe Meeting Zones</h3>
+                        <p>Meet at our security-monitored points for safe viewing.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- LISTINGS SECTION -->
+        <section class="listings" id="listings">
+            <div class="container">
+                <div class="list-header">
+                    <h2>Featured Verified Listings</h2>
+                    <a href="#" class="link">View All Listings →</a>
+                </div>
+                <div class="car-grid">
+                    <!-- Example Car -->
+                    <div class="car-card">
+                        <div class="car-tag">Verified</div>
+                        <div class="car-img" style="background-image: url('https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=500&q=60')"></div>
+                        <div class="car-info">
+                            <h3>2018 Toyota Hilux GD6</h3>
+                            <p class="price">$32,500</p>
+                            <p class="loc">📍 Harare • Diesel • Manual</p>
+                            <div class="card-action">
+                                <button class="btn-outline">Details</button>
+                                <button class="btn-primary-sm">Book Test Drive</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SERVICES SECTION -->
+       <section class="services" id="services">
+  <div class="container">
+    <div class="section-title">
+      <h2>Our Professional Services</h2>
+    </div>
+
+    <table class="services-table">
+      <thead>
+        <tr>
+          <th>Service</th>
+          <th>Description</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Mechanic Inspection</strong></td>
+          <td>Don't buy a lemon. Get a professional mechanic inspection report.</td>
+          <td><a href="#" class="action-link">Learn More</a></td>
+        </tr>
+
+        <tr>
+          <td><strong>Towing & Recovery</strong></td>
+          <td>Stuck? We provide 24/7 roadside assistance anytime.</td>
+          <td><a href="#" class="action-link">Call Support</a></td>
+        </tr>
+
+        <tr>
+          <td><strong>Car Rentals</strong></td>
+          <td>Verified rental fleet for business or personal travel.</td>
+          <td><a href="#" class="action-link">Browse Fleet</a></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<br><br>
+
+
+        <!-- CONTACT SECTION -->
+ <section class="pro-contact-section">
+    <div class="container contact-wrapper">
+        
+        <!-- LEFT SIDE: Info Panel -->
+        <div class="contact-info-panel">
+            <div class="info-content">
+                <span class="security-badge">🛡️ Roy's Security Support</span>
+                <h2>Get in Touch</h2>
+                <p>Have questions about a listing or our manual document verification process? Our investigators are here to help you trade safely.</p>
+                
+                <div class="contact-methods">
+                    <div class="method-item">
+                        <div class="method-icon">📍</div>
+                        <div class="method-text">
+                            <strong>Head Office</strong>
+                            <span>122 Samora Machel Ave, Harare</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="action-buttons">
+                    <a href="Reg.html" class="btn-main-blue">
+                        <span class="icon">👉</span> Book Verification
+                    </a>
+                    <a href="contact.html" class="btn-outline-white">
+                        <span class="icon">📞</span> Secure Call Line
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- RIGHT SIDE: Contact Form -->
+        <div class="contact-form-panel">
+            <form class="pro-contact-form" id="mainContactForm">
+                <h3>Send a Message</h3>
+                <div class="input-row">
+                    <div class="field">
+                        <label>Full Name</label>
+                        <input type="text" placeholder="John Doe" required>
+                    </div>
+                    <div class="field">
+                        <label>Email Address</label>
+                        <input type="email" placeholder="john@example.com" required>
+                    </div>
+                </div>
+                
+                <div class="field">
+                    <label>How can we help you?</label>
+                    <textarea rows="5" placeholder="Provide details about the car or listing..."></textarea>
+                </div>
+
+                <button type="submit" class="btn-send-message">
+                    Send Secure Message <span>🚀</span>
+                </button>
+            </form>
+        </div>
+
+    </div>
+</section>
+
+<br><br><br>
+
+    <!-- PROFESSIONAL FOOTER -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col about">
+                <div class="logo">🛡️ ZimSafe<span>Auto</span></div>
+                <p>The safest marketplace for cars in Zimbabwe. Built on trust, security, and verification.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="Browse.html">Security</a></li>
+                    <li><a href="services.html">Services</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <ul>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="How.html">How it Works</a></li>
+                       <li><a href="About.html">About us</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Diaspora</h4>
+               <ul>
+                    <li><a href="Reg.html">Book Now</a></li>
+                    <li><a href="contact.html">Contact via Platform</a></li>
+                     <li><a href="Mech.html">Mechanics</a></li>
+                    <li><a href="Tow.html">Towing</a></li>
+                     <li><a href="Car.html">Car Rental</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 ZimSafeAuto. Private Investigation License #4402.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

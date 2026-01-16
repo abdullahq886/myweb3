@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Secure Payment | ZimSafeAuto Marketplace</title>
+    <link rel="stylesheet" href="pay.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="payment-wrapper">
+        <!-- 1. HEADER -->
+        <header class="payment-header">
+            <div class="container flex-between">
+                <div class="logo">🛡️ ZimSafe<span>Auto</span></div>
+                <div class="security-lock">🔒 SSL Secure Checkout</div>
+                <button id="themeToggle" class="theme-btn">🌙</button>
+            </div>
+        </header>
+
+        <main class="container payment-grid">
+            
+            <!-- LEFT: PAYMENT SELECTION -->
+            <section class="payment-selection">
+                <h2>Activate Your Listing</h2>
+                <p class="subtitle">Select your vehicle size and preferred payment method.</p>
+
+                <!-- STEP 1: CHOOSE SIZE -->
+                <div class="step-box">
+                    <span class="step-label">Step 1: Choose Vehicle Size</span>
+                    <div class="size-cards">
+                        <div class="size-card" data-price="10" data-size="Small Car">
+                            <div class="card-icon">🚗</div>
+                            <div class="card-info">
+                                <h3>Small Car</h3>
+                                <p>Sedans, Hatchbacks, Coupes</p>
+                            </div>
+                            <div class="price-tag">$10</div>
+                        </div>
+                        <div class="size-card" data-price="20" data-size="Big Car">
+                            <div class="card-icon">🛻</div>
+                            <div class="card-info">
+                                <h3>Big Car / SUV</h3>
+                                <p>Trucks, SUVs, Minivans, Buses</p>
+                            </div>
+                            <div class="price-tag">$20</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- STEP 2: PAYMENT METHOD -->
+                <div class="step-box">
+                    <span class="step-label">Step 2: Choose Payment Method</span>
+                    <div class="method-tabs">
+                        <button class="method-tab active" data-method="local">Local (Zimbabwe)</button>
+                        <button class="method-tab" data-method="intl">International Card</button>
+                    </div>
+
+                    <!-- Local Method (PayNow) -->
+                    <div id="local-method" class="method-content active">
+                        <div class="payment-option-card">
+                            <img src="https://via.placeholder.com/120x40?text=PayNow+Logo" alt="PayNow">
+                            <p>Pay via EcoCash, OneMoney, or ZimSwitch Zipit.</p>
+                            <button class="btn-pay" id="payNowBtn">Pay via PayNow</button>
+                        </div>
+                    </div>
+
+                    <!-- International Method (Visa/Stripe) -->
+                    <div id="intl-method" class="method-content">
+                        <div class="payment-option-card">
+                            <img src="https://via.placeholder.com/150x40?text=Visa+Mastercard" alt="Cards">
+                            <p>Pay securely via international Visa, Mastercard, or AMEX.</p>
+                            <button class="btn-pay" id="stripeBtn">Pay via International Card</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- RIGHT: ORDER SUMMARY -->
+            <aside class="order-sidebar">
+                <div class="summary-card card">
+                    <h3>Order Summary</h3>
+                    <div class="summary-item">
+                        <span>Listing Type:</span>
+                        <strong id="summary-size">Select Size</strong>
+                    </div>
+                    <div class="summary-item">
+                        <span>Validity:</span>
+                        <strong>30 Days Live Ad</strong>
+                    </div>
+                    <div class="summary-item">
+                        <span>Security Audit:</span>
+                        <strong>Included ✅</strong>
+                    </div>
+                    <hr>
+                    <div class="summary-total flex-between">
+                        <span>Total Payable:</span>
+                        <span class="total-price" id="summary-price">$0.00</span>
+                    </div>
+                    <p class="terms-note">By paying, you agree to Roy's Security Team's manual audit of your documents.</p>
+                </div>
+
+                <!-- Trust Badge -->
+                <div class="trust-box">
+                    <img src="https://via.placeholder.com/50" alt="Roy PI">
+                    <p>Verified by Roy's Security Agency <br><strong>License #4402</strong></p>
+                </div>
+            </aside>
+        </main>
+
+        <!-- 3. SUCCESS OVERLAY (Hidden by default) -->
+        <div class="payment-overlay" id="successOverlay">
+            <div class="success-modal">
+                <div class="success-icon">✅</div>
+                <h2>Payment Successful!</h2>
+                <p>Your listing fee has been confirmed. Roy's Security Team is now auditing your vehicle documents.</p>
+                <div class="receipt-box">
+                    <p>Transaction ID: <span id="transID">#ZSA-99201</span></p>
+                    <p>Vehicle: <span id="finalVehicle">Small Car</span></p>
+                </div>
+                <a href="Sell.html" class="btn-primary">Go to My Dashboard</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="pay.js"></script>
+</body>
+</html>

@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global Master Admin | ZimSafeAuto Security</title>
+    <link rel="stylesheet" href="Admin.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="admin-container">
+        <!-- SIDEBAR NAVIGATION -->
+        <aside class="sidebar">
+            <div class="sidebar-brand">
+                🛡️ ZimSafe<span>Admin</span>
+                <p>System Ver: 1.0.4 [Stable]</p>
+            </div>
+            
+            <nav class="admin-nav">
+                <button class="nav-link active" data-tab="overview">📊 Overview</button>
+                <button class="nav-link" data-tab="users">👥 User Management</button>
+                <button class="nav-link" data-tab="listings">🚗 Listings Management</button>
+                <button class="nav-link" data-tab="verification">🛡️ Verification Center <span class="badge-count">12</span></button>
+                <button class="nav-link" data-tab="payments">💳 Payments & Logs</button>
+                <button class="nav-link" data-tab="messages">💬 Message Monitor</button>
+                <button class="nav-link" data-tab="reviews">🌟 Reviews & Ratings</button>
+                <button class="nav-link" data-tab="settings">⚙️ System Settings</button>
+            </nav>
+
+            <div class="sidebar-bottom">
+                <p>Security Officer: <strong>Roy</strong></p>
+                <button class="btn-logout">System Lockdown</button>
+            </div>
+        </aside>
+
+        <!-- MAIN WORKSPACE -->
+        <main class="main-workspace">
+            <header class="workspace-header">
+                <div class="search-box">
+                    <input type="text" placeholder="Global Search (Users, Chassis #, Trans ID)...">
+                </div>
+                <div class="actions">
+                    <div class="server-status"><span class="pulse"></span> Server: Canada-HQ</div>
+                    <button id="themeToggle" class="theme-btn">☀️</button>
+                </div>
+            </header>
+
+            <!-- 1. OVERVIEW TAB -->
+            <div id="overview" class="tab-pane active">
+                <div class="stats-grid">
+                    <div class="stat-card"><h3>Total Revenue</h3><p>$14,250</p></div>
+                    <div class="stat-card"><h3>Pending Audits</h3><p>23</p></div>
+                    <div class="stat-card"><h3>Users Online</h3><p>142</p></div>
+                    <div class="stat-card danger"><h3>Fraud Alerts</h3><p>03</p></div>
+                </div>
+                <div class="recent-alerts-box card">
+                    <h3>🚨 Security Incident Feed</h3>
+                    <div class="alert-line">IP 192.168.1.1 flagged for multiple failed ID uploads. [Action Taken: Shadow Ban]</div>
+                </div>
+            </div>
+
+            <!-- 2. USER MANAGEMENT -->
+            <div id="users" class="tab-pane">
+                <div class="card">
+                    <div class="flex-between">
+                        <h3>All Registered Entities</h3>
+                        <div class="table-filters">
+                            <button class="filter-chip active">All</button>
+                            <button class="filter-chip">Sellers</button>
+                            <button class="filter-chip">Mechanics</button>
+                        </div>
+                    </div>
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>User ID</th>
+                                <th>Name</th>
+                                <th>Role</th>
+                                <th>Verification</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>#ZSA-881</td>
+                                <td>Tinashe Murwira</td>
+                                <td>Seller</td>
+                                <td><span class="status-tag success">Verified</span></td>
+                                <td><button class="btn-suspend">Suspend</button></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- 3. LISTINGS MANAGEMENT -->
+            <div id="listings" class="tab-pane">
+                <div class="card">
+                    <h3>Inventory Audit</h3>
+                    <div class="listing-audit-grid">
+                        <div class="audit-item card">
+                            <div class="audit-img"></div>
+                            <h4>Toyota Hilux 2021</h4>
+                            <p>Seller: Roy Dev</p>
+                            <div class="btn-group">
+                                <button class="btn-approve">Approve</button>
+                                <button class="btn-reject">Reject</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 4. VERIFICATION CENTER (Side-by-Side Audit) -->
+            <div id="verification" class="tab-pane">
+                <div class="audit-workspace">
+                    <div class="audit-left card">
+                        <h3>Submitted ID / Passport</h3>
+                        <div class="document-viewer">ID IMAGE PLACEHOLDER</div>
+                    </div>
+                    <div class="audit-right card">
+                        <h3>Submitted Vehicle Logbook</h3>
+                        <div class="document-viewer">LOGBOOK IMAGE PLACEHOLDER</div>
+                        <div class="audit-actions">
+                            <button class="btn-approve full-width">Confirm Authenticity ✅</button>
+                            <button class="btn-reject full-width">Mark as Fraudulent ❌</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 5. PAYMENTS MANAGEMENT -->
+            <div id="payments" class="tab-pane">
+                <div class="card">
+                    <div class="flex-between">
+                        <h3>Financial Logs (PayNow & Visa)</h3>
+                        <button class="btn-primary">Export CSV Report</button>
+                    </div>
+                    <div class="payment-logs">
+                        <div class="log-entry">
+                            <span>#TXN-9901</span>
+                            <strong>$20.00</strong>
+                            <span>SUV Listing</span>
+                            <span class="method visa">VISA</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 6. MESSAGE MONITORING -->
+            <div id="messages" class="tab-pane">
+                <div class="card">
+                    <h3>Global Chat Monitor (Read-Only)</h3>
+                    <div class="monitor-chat">
+                        <div class="chat-thread">
+                            <p><strong>Seller:</strong> Please send deposit via Ecocash.</p>
+                            <p><strong>System Note:</strong> <span class="red">KEYWORD FLAG: "Deposit" detected.</span></p>
+                            <button class="btn-flag">Flag Thread</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 7. REVIEWS & RATINGS -->
+            <div id="reviews" class="tab-pane">
+                <div class="card">
+                    <h3>Rating Moderation</h3>
+                    <div class="review-mod">
+                        <p>"Bad seller, don't buy!" - <strong>User#11</strong></p>
+                        <button class="btn-reject">Remove Review</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 8. SYSTEM SETTINGS -->
+            <div id="settings" class="tab-pane">
+                <div class="card settings-grid">
+                    <div class="setting-item">
+                        <label>Small Car Fee (USD)</label>
+                        <input type="number" value="10">
+                    </div>
+                    <div class="setting-item">
+                        <label>Big Car Fee (USD)</label>
+                        <input type="number" value="20">
+                    </div>
+                    <div class="setting-item">
+                        <label>Security Lockdown Mode</label>
+                        <button class="btn-reject">ACTIVATE KILL-SWITCH</button>
+                    </div>
+                </div>
+            </div>
+
+        </main>
+    </div>
+
+    <script src="Admin.js"></script>
+</body>
+</html>

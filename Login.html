@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Secure Login | ZimSafeAuto - Private Security Portal</title>
+    <link rel="stylesheet" href="Login.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <main class="auth-container">
+        <!-- LEFT SIDE: Security Info -->
+        <section class="auth-sidebar hide-mobile">
+            <div class="sidebar-inner">
+                <div class="logo-large">🛡️ ZimSafe<span>Auto</span></div>
+                <h2>Secure Access <br>To Your Dashboard.</h2>
+                <p>Authorized access only. Every login attempt is logged and monitored by Roy's Security Team to protect our marketplace integrity.</p>
+                
+                <div class="security-list">
+                    <div class="s-item">🔒 End-to-End Encrypted Login</div>
+                    <div class="s-item">🛡️ Fraud Prevention Active</div>
+                    <div class="s-item">📋 PI License #4402 Regulated</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- RIGHT SIDE: Auth Forms -->
+        <section class="auth-content">
+            <div class="form-card">
+                <div class="form-header">
+                    <a href="index.html" class="back-link">← Home</a>
+                    <button id="themeToggle" class="theme-btn">🌙</button>
+                </div>
+
+                <!-- LOGIN VIEW -->
+                <div id="loginView" class="form-view active">
+                    <h1>Welcome Back</h1>
+                    <p class="subtitle">Please enter your credentials to manage your listings.</p>
+
+                    <form id="loginForm">
+                        <div class="input-group">
+                            <label>Registered Email</label>
+                            <input type="email" id="loginEmail" placeholder="name@domain.com" required>
+                        </div>
+                        
+                        <div class="input-group">
+                            <div class="label-flex">
+                                <label>Password</label>
+                                <button type="button" id="showForgot" class="link-btn">Forgot Password?</button>
+                            </div>
+                            <div class="password-wrapper">
+                                <input type="password" id="loginPass" placeholder="••••••••" required>
+                                <button type="button" class="toggle-pass" id="togglePass">👁️</button>
+                            </div>
+                        </div>
+
+                        <div class="form-options">
+                            <label class="checkbox-container">
+                                <input type="checkbox" checked>
+                                <span class="checkmark"></span>
+                                Remember this device
+                            </label>
+                        </div>
+
+                        <button type="submit" class="btn-primary full-width">Authorize & Login</button>
+                    </form>
+                    <p class="switch-auth">New to the platform? <a href="Reg.html">Register as Seller/Buyer</a></p>
+                </div>
+
+                <!-- FORGOT PASSWORD VIEW -->
+                <div id="forgotView" class="form-view">
+                    <h1>Reset Password</h1>
+                    <p class="subtitle">Enter your email and we'll send a security reset link to your verified address.</p>
+
+                    <form id="forgotForm">
+                        <div class="input-group">
+                            <label>Verification Email</label>
+                            <input type="email" placeholder="name@domain.com" required>
+                        </div>
+                        
+                        <button type="submit" class="btn-primary full-width">Send Reset Link</button>
+                        <button type="button" id="backToLogin" class="btn-text full-width">← Back to Login</button>
+                    </form>
+                </div>
+
+            </div>
+            <footer class="auth-footer">
+                Security Support: +263 770 000 000 | PI License: #4402
+            </footer>
+        </section>
+    </main>
+
+    <script src="Login.js"></script>
+</body>
+</html>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Authorize Account | ZimSafeAuto Security</title>
+    <link rel="stylesheet" href="Email.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <main class="verify-container">
+        <!-- THE VERIFICATION CARD -->
+        <section class="verify-card">
+            <header class="verify-header">
+                <div class="logo-small">🛡️ ZimSafe<span>Auto</span></div>
+                <button id="themeToggle" class="theme-btn">🌙</button>
+            </header>
+
+            <div class="verify-body">
+                <!-- Security Animation Icon -->
+                <div class="security-pulse">
+                    <div class="pulse-ring"></div>
+                    <div class="icon-inner">✉️</div>
+                </div>
+
+                <h1>Security Authorization</h1>
+                <p>We have sent a secure verification link to your email address:</p>
+                <div class="email-display" id="userEmail">user@example.com</div>
+
+                <div class="instructions">
+                    <p>Verification ensures that every member of the <strong>ZimSafeAuto</strong> ecosystem is a real person, reducing the risk of marketplace scams.</p>
+                </div>
+
+                <!-- Primary Action -->
+                <a href="#" class="btn-primary full-width" id="checkInboxBtn">Open Email Inbox</a>
+
+                <!-- Resend & Support -->
+                <div class="resend-section">
+                    <p>Didn't receive the email?</p>
+                    <button id="resendBtn" class="link-btn">Resend Link <span id="timer">(60s)</span></button>
+                </div>
+
+                <div class="security-note">
+                    <p>🛡️ Roy's Security Team: If you don't see the email, please check your <strong>Spam/Junk</strong> folder.</p>
+                </div>
+            </div>
+
+            <footer class="verify-footer">
+                <a href="Reg.html" class="back-link">← Use a different email</a>
+                <p>PI Agency License #4402</p>
+            </footer>
+        </section>
+    </main>
+
+    <script src="Email.js"></script>
+</body>
+</html>

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transaction Status | ZimSafeAuto Security</title>
+    <link rel="stylesheet" href="payst.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="status-wrapper">
+        <!-- HEADER -->
+        <header class="status-header">
+            <div class="container flex-between">
+                <div class="logo">🛡️ ZimSafe<span>Auto</span></div>
+                <button id="themeToggle" class="theme-btn">🌙</button>
+            </div>
+        </header>
+
+        <main class="container">
+            
+            <!-- STATE 1: SUCCESS VIEW (Visible by default) -->
+            <section id="successView" class="status-card success fade-in">
+                <div class="icon-section">
+                    <div class="checkmark-circle">
+                        <div class="checkmark"></div>
+                    </div>
+                </div>
+                
+                <div class="status-text">
+                    <h1>Payment Authorized</h1>
+                    <p>Your listing fee has been successfully processed. Roy's Security Team has been notified to begin your vehicle audit.</p>
+                </div>
+
+                <!-- OFFICIAL RECEIPT -->
+                <div class="receipt-container" id="printableReceipt">
+                    <div class="receipt-header flex-between">
+                        <h3>Transaction Receipt</h3>
+                        <span class="admin-ref">Ref: ZSA-AUDIT-99201</span>
+                    </div>
+                    <div class="receipt-body">
+                        <div class="receipt-row"><span>Date & Time:</span> <strong>Jan 14, 2026 | 14:20 CAT</strong></div>
+                        <div class="receipt-row"><span>Listing Type:</span> <strong>SUV / Big Car ($20)</strong></div>
+                        <div class="receipt-row"><span>Payment Method:</span> <strong>PayNow (EcoCash)</strong></div>
+                        <div class="receipt-row"><span>Admin Reference:</span> <strong>ROY-PI-4402-TRK</strong></div>
+                    </div>
+                    <div class="receipt-footer">
+                        <p>🔒 Secured by Roy's Security & Private Investigations</p>
+                    </div>
+                </div>
+
+                <div class="next-steps">
+                    <h4>What Happens Next?</h4>
+                    <ul>
+                        <li><span>1</span> Roy's team audits your uploaded Logbook & ID within 4 hours.</li>
+                        <li><span>2</span> Once cleared, your listing status will turn <strong class="green">"Live"</strong>.</li>
+                        <li><span>3</span> You will receive a WhatsApp confirmation.</li>
+                    </ul>
+                </div>
+
+                <div class="action-btns">
+                    <button class="btn-primary" onclick="window.location.href='sell.html'">Go to Dashboard</button>
+                    <button class="btn-outline" onclick="window.print()">Print Receipt 📄</button>
+                </div>
+            </section>
+
+            <!-- STATE 2: FAILURE VIEW (Hidden by default) -->
+            <section id="failureView" class="status-card failure fade-in" style="display: none;">
+                <div class="icon-section">
+                    <div class="cross-circle">
+                        <div class="cross"></div>
+                    </div>
+                </div>
+                <div class="status-text">
+                    <h1>Transaction Failed</h1>
+                    <p>We couldn't process your payment. This could be due to insufficient funds or a PayNow timeout.</p>
+                </div>
+                <div class="error-box">
+                    <p>Error Code: <strong>PAY_TIMEOUT_092</strong></p>
+                </div>
+                <div class="action-btns">
+                    <button class="btn-primary" onclick="window.location.href='pay.html'">Try Again</button>
+                    <button class="btn-outline" onclick="window.location.href='contact.html'">Contact Support</button>
+                </div>
+            </section>
+
+        </main>
+
+        <!-- FOOTER BADGE -->
+        <footer class="status-footer">
+            <div class="container text-center">
+                <p>🛡️ Private Investigation License #4402 | Harare Hub Support: +263 770 000 000</p>
+            </div>
+        </footer>
+    </div>
+
+    <script src="payst.js"></script>
+</body>
+</html>

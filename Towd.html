@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Towing Dispatch Portal | ZimSafeAuto Security</title>
+    <link rel="stylesheet" href="Towd.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="dashboard-wrapper">
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+            <div class="sidebar-brand">
+                🛡️ ZimSafe<span>Auto</span>
+            </div>
+            <nav class="sidebar-menu">
+                <button class="menu-link active" data-tab="overview">📊 Overview</button>
+                <button class="menu-link" data-tab="active-requests">🚨 Active Requests <span class="pulse-dot"></span></button>
+                <button class="menu-link" data-tab="location">📍 Location & Fleet</button>
+                <button class="menu-link" data-tab="messages">💬 Messages</button>
+                <button class="menu-link" data-tab="reviews">🌟 Ratings & Reviews</button>
+                <button class="menu-link" data-tab="profile">⚙️ Profile Management</button>
+            </nav>
+            <div class="sidebar-footer">
+                <div class="dispatch-toggle">
+                    <span>Dispatch Status:</span>
+                    <label class="switch"><input type="checkbox" checked><span class="slider"></span></label>
+                </div>
+                <a href="index.html" class="logout-btn">Logout</a>
+            </div>
+        </aside>
+
+        <!-- MAIN CONTENT -->
+        <main class="content-area">
+            <!-- Header -->
+            <header class="content-header">
+                <div class="header-info">
+                    <h2 id="tabTitle">Towing Overview</h2>
+                    <p>Dispatch Center: <strong>Harare Recovery Pro</strong></p>
+                </div>
+                <div class="header-actions">
+                    <button id="themeToggle" class="theme-btn">🌙</button>
+                    <div class="security-badge">🛡️ Vetted Recovery Partner</div>
+                </div>
+            </header>
+
+            <!-- T1: OVERVIEW -->
+            <div id="overview" class="tab-pane active">
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <h3>Today's Recoveries</h3>
+                        <p class="num">08</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>Avg Response Time</h3>
+                        <p class="num">22m</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>Active Fleet</h3>
+                        <p class="num">05/06</p>
+                    </div>
+                    <div class="stat-card revenue">
+                        <h3>Monthly Revenue</h3>
+                        <p class="num">$1,840</p>
+                    </div>
+                </div>
+
+                <div class="emergency-alert card">
+                    <div class="alert-flex">
+                        <div class="alert-text">
+                            <h3>🚨 New Recovery Request (High Priority)</h3>
+                            <p><strong>Vehicle:</strong> Broken Down SUV (Ford Ranger)</p>
+                            <p><strong>Location:</strong> Harare-Masvingo Highway (22km Marker)</p>
+                        </div>
+                        <button class="btn-primary" onclick="switchTab('active-requests')">Dispatch Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- T2: ACTIVE REQUESTS -->
+            <div id="active-requests" class="tab-pane">
+                <div class="requests-container">
+                    <div class="request-card card">
+                        <div class="req-header">
+                            <span class="status-new">New Request</span>
+                            <span class="timestamp">2 mins ago</span>
+                        </div>
+                        <div class="req-body">
+                            <h4>Standard Towing (Flatbed Needed)</h4>
+                            <p><strong>User:</strong> Tinashe M. (Verified Buyer)</p>
+                            <p><strong>Pickup:</strong> Sam Levy's Village, Borrowdale</p>
+                            <p><strong>Destination:</strong> Mechanic Hub, Avondale</p>
+                        </div>
+                        <div class="req-footer">
+                            <button class="btn-accept">Accept & Dispatch</button>
+                            <button class="btn-decline">Pass to Nearest</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- T3: LOCATION & AVAILABILITY -->
+            <div id="location" class="tab-pane">
+                <div class="fleet-management card">
+                    <h3>Fleet & Hub Management</h3>
+                    <div class="fleet-list">
+                        <div class="truck-item">
+                            <div class="truck-info">
+                                <strong>Truck #01 (Flatbed)</strong>
+                                <p>Driver: Blessing S. (ID Verified)</p>
+                            </div>
+                            <span class="status-badge online">Available</span>
+                        </div>
+                        <div class="truck-item">
+                            <div class="truck-info">
+                                <strong>Truck #02 (Heavy Duty)</strong>
+                                <p>Driver: Farai K. (ID Verified)</p>
+                            </div>
+                            <span class="status-badge busy">On Job</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- T4: REVIEWS & RATINGS -->
+            <div id="reviews" class="tab-pane">
+                <div class="reviews-wrapper">
+                    <div class="review-item card">
+                        <div class="rev-head">
+                            <strong>John D.</strong>
+                            <span>⭐⭐⭐⭐⭐</span>
+                        </div>
+                        <p>"Quick response on the highway. Felt safe because the driver was vetted by Roy's team."</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- T5: PROFILE MANAGEMENT -->
+            <div id="profile" class="tab-pane">
+                <div class="card">
+                    <h3>Towing Company Credentials</h3>
+                    <form class="pro-form">
+                        <div class="form-row">
+                            <label>Company Legal Name</label>
+                            <input type="text" value="Harare Recovery Professionals Ltd">
+                        </div>
+                        <div class="form-row">
+                            <label>Service Radius (KM)</label>
+                            <input type="number" value="50">
+                        </div>
+                        <div class="security-docs">
+                            <p>🛡️ Fleet Insurance & ZRP Permits: <strong>Verified ✅</strong></p>
+                        </div>
+                        <button type="button" class="btn-primary">Update Profile</button>
+                    </form>
+                </div>
+            </div>
+
+        </main>
+    </div>
+
+    <script src="Towd.js"></script>
+</body>
+</html>

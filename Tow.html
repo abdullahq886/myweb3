@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Towing & Roadside | ZimSafeAuto</title>
+    <link rel="stylesheet" href="Tow.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- MOBILE MENU OVERLAY -->
+    <div class="mobile-drawer" id="mobileOverlay">
+        <button class="close-btn" id="closeBtn">&times;</button>
+        <nav class="mobile-nav">
+            <a href="index.html">Home</a>
+            <a href="security.html">Security</a>
+            <a href="verified-cars.html">Verified Cars</a>
+            <a href="Mech.html">Mechanics</a>
+            <a href="Tow.html" class="active">Towing & Recovery</a>
+            <a href="contact.html">Contact Support</a>
+        </nav>
+    </div>
+
+     <!-- STICKY HEADER -->
+    <header class="header">
+        <div class="container nav-container">
+            <div class="logo">
+                <a href="index.html">🛡️ ZimSafe<span>Auto</span></a>
+            </div>
+            
+
+            
+            <nav class="nav-links" id="navLinks">
+                <a href="index.html" class="active">Home</a>
+                <a href="Browse.html">Browse Cars</a>
+                <a href="Carl.html">Car Listing Details</a>
+                <div class="dropdown">
+  <a href="services.html" class="drop-link">Services ▾</a>
+
+  <div class="dropdown-menu">
+    <a href="Tow.html">Towing Services</a>
+    <a href="Mech.html">Mechanic Services</a>
+    <a href="Car.html">Car Rental Services</a>
+   
+  </div>
+</div>
+
+                <a href="Dias.html">Diaspora</a>
+                <a href="Trust.html">Trust and Safety</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button id="themeToggle" class="theme-btn">🌙</button>
+                
+                <div class="auth-buttons">
+                    <a href="Login.html" class="btn-text">Login</a>
+                    <a href="Reg.html" class="btn-primary">Sell Car</a>
+                </div>
+                <!-- Mobile Toggle -->
+            </div>
+        </div>
+    </header>
+    <main>
+        <!-- HERO (Stacked on Mobile) -->
+        <section class="hero">
+            <div class="container hero-grid">
+                <div class="hero-text">
+                    <span class="emergency-badge">🚨 24/7 Response</span>
+                    <h1>Roadside Assistance <br><span class="highlight">You Can Trust.</span></h1>
+                    <p>Security-cleared drivers and real-time GPS tracking for your peace of mind.</p>
+                    <a href="tel:+263770000000" class="btn-emergency">Call Hotline Now</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- SERVICES (3 Cols to 1 Col) -->
+        <section class="container section-padding">
+            <div class="tow-grid">
+                <div class="service-card">
+                    <span class="card-icon">🚛</span>
+                    <h3>Standard Towing</h3>
+                    <p>Local city recovery and short distance moves.</p>
+                    <span class="price">From $40</span>
+                </div>
+                <div class="service-card featured">
+                    <span class="card-icon">🏗️</span>
+                    <h3>Flatbed Recovery</h3>
+                    <p>Safe transport for SUVs and long-distance hauls.</p>
+                    <span class="price">From $75</span>
+                </div>
+                <div class="service-card">
+                    <span class="card-icon">⚡</span>
+                    <h3>Roadside Assist</h3>
+                    <p>Jumpstarts, fuel, and tire changes at your location.</p>
+                    <span class="price">From $25</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECURITY TRUST (Side-by-side to Stacked) -->
+        <section class="trust-section">
+            <div class="container trust-flex">
+                <div class="trust-content">
+                    <h2>Vetted by Roy's Security</h2>
+                    <p>We don't just tow cars; we protect drivers. All our recovery operations are monitored 24/7 by Roy's Security Team.</p>
+                    <ul class="trust-list">
+                        <li>✅ Background Checked Drivers</li>
+                        <li>✅ GPS Tracked Recovery Trucks</li>
+                        <li>✅ Security Escort Available</li>
+                    </ul>
+                </div>
+                <div class="trust-badge-area">
+                    <div class="pi-stamp">License #4402</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- DIASPORA CTA -->
+        <section class="container section-padding">
+            <div class="diaspora-box">
+                <h2>Helping Family from Abroad?</h2>
+                <p>Securely book and pay for recovery from Canada, UK, or SA.</p>
+                <button class="btn-white" onclick="secureBooking()">Diaspora Booking</button>
+            </div>
+        </section>
+    </main><br><br><br><br>
+
+    <!-- PROFESSIONAL FOOTER -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col about">
+                <div class="logo">🛡️ ZimSafe<span>Auto</span></div>
+                <p>The safest marketplace for cars in Zimbabwe. Built on trust, security, and verification.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="Security.html">Security</a></li>
+                    <li><a href="services.html">Services</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <ul>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+               <h4>Diaspora</h4>
+               <ul>
+                    <li><a href="Reg.html">Book Now</a></li>
+                    <li><a href="contact.html">Contact via Platform</a></li>
+                     <li><a href="Mech.html">Mechanics</a></li>
+                    <li><a href="Tow.html">Towing</a></li>
+                     <li><a href="Car.html">Car Rental</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 ZimSafeAuto. Private Investigation License #4402.</p>
+        </div>
+    </footer>
+
+    <script src="Tow.js"></script>
+</body>
+</html>

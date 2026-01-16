@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Secure Messages | ZimSafeAuto Security</title>
+    <link rel="stylesheet" href="Mess.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="messenger-wrapper">
+        <!-- 1. LEFT SIDEBAR: CONVERSATION LIST -->
+        <aside class="chat-sidebar">
+            <div class="sidebar-header">
+                <div class="logo-small">🛡️ ZimSafe<span>Auto</span></div>
+                <button id="themeToggle" class="theme-btn">🌙</button>
+            </div>
+
+            <div class="search-chats">
+                <input type="text" placeholder="Search conversations...">
+            </div>
+
+            <div class="chat-filters">
+                <button class="filter-btn active">All</button>
+                <button class="filter-btn">Buyers</button>
+                <button class="filter-btn">Services</button>
+            </div>
+
+            <div class="conversation-list">
+                <!-- Chat Item 1 (Buyer/Seller) -->
+                <div class="chat-item active" data-type="deal">
+                    <div class="avatar">JM</div>
+                    <div class="chat-info">
+                        <div class="name-row">
+                            <h4>John (Buyer) <span class="v-badge">✓</span></h4>
+                            <span class="time">10:45 AM</span>
+                        </div>
+                        <p class="preview">Is the Hilux logbook verified?</p>
+                    </div>
+                </div>
+
+                <!-- Chat Item 2 (Service Request) -->
+                <div class="chat-item" data-type="service">
+                    <div class="avatar mechanic">🛠️</div>
+                    <div class="chat-info">
+                        <div class="name-row">
+                            <h4>Expert Tinashe</h4>
+                            <span class="time">Yesterday</span>
+                        </div>
+                        <p class="preview">Inspection report is ready.</p>
+                    </div>
+                </div>
+                
+                <!-- Chat Item 3 -->
+                <div class="chat-item" data-type="deal">
+                    <div class="avatar">SA</div>
+                    <div class="chat-info">
+                        <div class="name-row">
+                            <h4>Sarah (Seller)</h4>
+                            <span class="time">Mon</span>
+                        </div>
+                        <p class="preview">I can meet at the Safe Zone.</p>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <!-- 2. CENTER: ACTIVE CHAT AREA -->
+        <main class="chat-main">
+            <!-- Chat Header -->
+            <header class="chat-header flex-between">
+                <div class="header-user">
+                    <div class="avatar">JM</div>
+                    <div class="user-meta">
+                        <h3>John (Buyer) <span class="v-text">Verified Identity</span></h3>
+                        <span class="online-status">Online</span>
+                    </div>
+                </div>
+                <div class="header-actions">
+                    <div class="admin-monitor-tag">🛡️ Admin Monitoring Active</div>
+                    <button class="btn-icon">📞</button>
+                    <button class="btn-icon">⋮</button>
+                </div>
+            </header>
+
+            <!-- Message Area -->
+            <div class="message-area" id="messageArea">
+                <div class="security-notice">
+                    🛡️ <strong>Roy's Security Alert:</strong> This chat is being monitored for your safety. Never share passwords or make payments outside of PayNow/Visa links provided by our system.
+                </div>
+
+                <div class="msg received">
+                    <p>Hi, I am interested in your 2019 Toyota Hilux. Has Roy's team cleared the Interpol check yet?</p>
+                    <span class="msg-time">10:42 AM</span>
+                </div>
+
+                <div class="msg sent">
+                    <p>Yes, John! The security audit was completed this morning. I am uploading the clearance certificate now.</p>
+                    <span class="msg-time">10:44 AM</span>
+                </div>
+
+                <div class="msg received">
+                    <p>Great! Can we meet at the Avondale Safe Zone tomorrow?</p>
+                    <span class="msg-time">10:45 AM</span>
+                </div>
+            </div>
+
+            <!-- Input Area -->
+            <footer class="chat-footer">
+                <div class="input-wrapper">
+                    <button class="btn-attach" title="Attach Document">📎</button>
+                    <input type="text" id="chatInput" placeholder="Type your secure message here...">
+                    <button class="btn-send" id="sendBtn">Send</button>
+                </div>
+            </footer>
+        </main>
+
+        <!-- 3. RIGHT: CONTEXT/USER INFO (Hidden on small screens) -->
+        <aside class="chat-details hide-tablet">
+            <div class="details-card">
+                <h3>Listing Context</h3>
+                <div class="mini-car-card">
+                    <div class="mini-img"></div>
+                    <div class="mini-info">
+                        <strong>Toyota Hilux GD6</strong>
+                        <p>$32,500</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="details-card security">
+                <h3>Security Profile</h3>
+                <div class="security-checklist">
+                    <div class="check">✅ ID Verified</div>
+                    <div class="check">✅ Logbook Checked</div>
+                    <div class="check">✅ No Fraud Flags</div>
+                </div>
+                <button class="btn-report">Report this User 🚩</button>
+            </div>
+        </aside>
+    </div>
+
+    <script src="Mess.js"></script>
+</body>
+</html>

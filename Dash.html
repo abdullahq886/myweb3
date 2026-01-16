@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buyer Dashboard | ZimSafeAuto Security Portal</title>
+    <link rel="stylesheet" href="Dash.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="dashboard-container">
+        <!-- 1. SIDEBAR NAVIGATION -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="logo-small">🛡️ ZimSafe<span>Auto</span></div>
+            </div>
+            <nav class="sidebar-nav">
+                <button class="nav-item active" data-tab="overview">📊 Overview</button>
+                <button class="nav-item" data-tab="messages">💬 My Messages <span class="badge-count">3</span></button>
+                <button class="nav-item" data-tab="saved">⭐ Saved Listings</button>
+                <button class="nav-item" data-tab="reviews">🌟 Reviews & Ratings</button>
+                <button class="nav-item" data-tab="settings">⚙️ Profile & Settings</button>
+            </nav>
+            <div class="sidebar-footer">
+                <a href="index.html" class="logout-btn">🚪 Logout</a>
+            </div>
+        </aside>
+
+        <!-- 2. MAIN CONTENT AREA -->
+        <main class="main-content">
+            <!-- Top Bar -->
+            <header class="top-bar">
+                <div class="welcome-text">
+                    <h2>Hello, Tinashe! 👋</h2>
+                    <p>Welcome to your secure buyer portal.</p>
+                </div>
+                <div class="top-bar-actions">
+                    <button id="themeToggle" class="theme-btn">🌙</button>
+                    <div class="user-profile">
+                        <div class="profile-img">T</div>
+                        <span class="verification-tag">Verified Buyer</span>
+                    </div>
+                </div>
+            </header>
+
+            <!-- DASHBOARD TABS -->
+            
+            <!-- T1: OVERVIEW -->
+            <div id="overview" class="tab-content active">
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <h3>Saved Cars</h3>
+                        <p class="stat-num">12</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>Active Chats</h3>
+                        <p class="stat-num">03</p>
+                    </div>
+                    <div class="stat-card security">
+                        <h3>Security Level</h3>
+                        <p class="stat-status">Verified</p>
+                    </div>
+                </div>
+
+                <div class="recent-activity">
+                    <h3>Recent Activity</h3>
+                    <div class="activity-list">
+                        <div class="activity-item">
+                            <span>🕒 2 hours ago</span>
+                            <p>You sent an inquiry for <strong>2019 Toyota Hilux</strong>.</p>
+                        </div>
+                        <div class="activity-item">
+                            <span>🕒 Yesterday</span>
+                            <p>Roy's Team verified the logbook for your saved <strong>Mazda Axela</strong>.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- T2: MESSAGES (High Content UI) -->
+            <div id="messages" class="tab-content">
+                <div class="messenger-layout">
+                    <div class="chat-list">
+                        <div class="chat-thumb active">
+                            <strong>John (Seller)</strong>
+                            <p>Is the price negotiable?</p>
+                        </div>
+                        <div class="chat-thumb">
+                            <strong>Roy's Security</strong>
+                            <p>Your ID has been verified.</p>
+                        </div>
+                    </div>
+                    <div class="chat-window">
+                        <div class="security-warning">
+                            🛡️ Security Check: Never share your bank details in this chat.
+                        </div>
+                        <div class="chat-messages">
+                            <!-- Messages go here -->
+                        </div>
+                        <div class="chat-input-area">
+                            <input type="text" placeholder="Type a secure message...">
+                            <button class="btn-primary">Send</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- T3: SAVED LISTINGS -->
+            <div id="saved" class="tab-content">
+                <div class="listings-grid">
+                    <div class="saved-card">
+                        <div class="card-img-placeholder"></div>
+                        <h4>2018 Toyota GD6</h4>
+                        <p class="price">$32,500</p>
+                        <button class="btn-outline-sm">View Car</button>
+                        <button class="btn-danger-text">Remove</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- T4: REVIEWS & SETTINGS (Placeholder for brevity) -->
+            <div id="reviews" class="tab-content">
+                <h3>Your Ratings & Feedback</h3>
+                <p>You have not received any ratings yet. Ratings appear after a verified transaction.</p>
+            </div>
+
+            <div id="settings" class="tab-content">
+                <h3>Account Settings</h3>
+                <form class="settings-form">
+                    <div class="form-row">
+                        <label>Full Name</label>
+                        <input type="text" value="Tinashe Murwira">
+                    </div>
+                    <div class="form-row">
+                        <label>WhatsApp Number</label>
+                        <input type="tel" value="+263 770 000 000">
+                    </div>
+                    <button class="btn-primary">Update Profile</button>
+                </form>
+            </div>
+
+        </main>
+    </div>
+
+    <script src="Dash.js"></script>
+</body>
+</html>

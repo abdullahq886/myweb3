@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>ZimSafeAuto | Secure Car Hire & Sales Zimbabwe</title>
+    <link rel="stylesheet" href="Car.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- TOP SECURITY BAR -->
+    <div class="top-bar">
+        <div class="container flex-between">
+            <div class="security-status">
+                <span>🛡️ <strong>Roy's Security Team:</strong> 1,402 Verified Listings | License #4402</span>
+            </div>
+            <div class="ticker-license hide-mobile">
+                <span>📍 Harare Hub • Bulawayo Hub • Victoria Falls • Diaspora Support</span>
+            </div>
+        </div>
+    </div>
+
+   <!-- STICKY HEADER -->
+    <header class="header">
+        <div class="container nav-container">
+            <div class="logo">
+                <a href="index.html">🛡️ ZimSafe<span>Auto</span></a>
+            </div>
+            
+
+            
+            <nav class="nav-links" id="navLinks">
+                <a href="index.html" class="active">Home</a>
+                <a href="Browse.html">Browse Cars</a>
+                <a href="Carl.html">Car Listing Details</a>
+                <div class="dropdown">
+  <a href="services.html" class="drop-link">Services ▾</a>
+
+  <div class="dropdown-menu">
+    <a href="Tow.html">Towing Services</a>
+    <a href="Mech.html">Mechanic Services</a>
+    <a href="Car.html">Car Rental Services</a>
+  </div>
+</div>
+
+                <a href="Dias.html">Diaspora</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button id="themeToggle" class="theme-btn">🌙</button>
+                
+                <div class="auth-buttons">
+                    <a href="Login.html" class="btn-text">Login</a>
+                    <a href="Reg.html" class="btn-primary">Sell Car</a>
+                </div>
+    </header>
+
+    <!-- MOBILE MENU -->
+    <div class="mobile-overlay" id="mobileMenu">
+        <button class="close-btn" id="closeBtn">&times;</button>
+        <nav class="mobile-nav">
+            <a href="#home">Home</a>
+            <a href="#inventory">Verified Inventory</a>
+            <a href="#rent">Cars for Hire</a>
+            <a href="#companies">Rental Companies</a>
+            <a href="#contact">Request Booking</a>
+            <hr>
+            <a href="#" class="btn-primary">Login / Register</a>
+        </nav>
+    </div>
+
+    <main>
+        <!-- HERO SECTION -->
+        <section class="hero" id="home">
+            <div class="container hero-grid">
+                <div class="hero-text">
+                    <span class="vetted-badge">Security-Vetted Fleet</span>
+                    <h1>Trustworthy Car Hire & Sales in <span class="highlight">Zimbabwe.</span></h1>
+                    <p>Whether you're visiting from the Diaspora or buying locally, our Private Investigators verify every vehicle and provider for your safety.</p>
+                    <div class="hero-stats">
+                        <div class="stat"><strong>50+</strong><span>Verified Partners</span></div>
+                        <div class="stat"><strong>24/7</strong><span>Roadside Support</span></div>
+                    </div>
+                </div>
+
+                <!-- RENTAL & SALES SEARCH BOX -->
+                <div class="search-panel">
+                    <div class="search-tabs">
+                        <button class="tab active" data-target="buy-form">Buy a Car</button>
+                        <button class="tab" data-target="rent-form">Rent a Car</button>
+                    </div>
+                    <form class="search-form" id="searchForm">
+                        <div class="form-group">
+                            <label>Pick-up Location</label>
+                            <select><option>Harare Airport (HRE)</option><option>Bulawayo</option><option>Vic Falls</option></select>
+                        </div>
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label>Car Type</label>
+                                <select><option>SUV / 4x4</option><option>Economy</option><option>Luxury</option></select>
+                            </div>
+                            <div class="form-group">
+                                <label>Daily Budget</label>
+                                <input type="number" placeholder="Max USD">
+                            </div>
+                        </div>
+                        <button type="submit" class="btn-search">Search Available Fleet</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- CARS AVAILABLE FOR HIRE -->
+        <section class="inventory section-padding" id="rent">
+            <div class="container">
+                <div class="section-header flex-between">
+                    <div>
+                        <h2>Cars Available for Hire</h2>
+                        <p>All rental cars are GPS-tracked and mechanically audited.</p>
+                    </div>
+                    <a href="#" class="blue-link">View Full Fleet →</a>
+                </div>
+
+                <div class="car-grid">
+                    <!-- Rental Card 1 -->
+                    <article class="car-card">
+                        <div class="price-badge">$75<span>/day</span></div>
+                        <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=500');"></div>
+                        <div class="card-body">
+                            <div class="card-meta">2021 • Automatic • Diesel</div>
+                            <h3>Toyota Fortuner GD-6</h3>
+                            <p class="loc">📍 Harare Airport Pickup Available</p>
+                            <div class="card-footer">
+                                <div class="comp-tag">Elite Rentals Zim ✓</div>
+                                <button class="btn-outline-sm open-booking" data-car="Toyota Fortuner">Book Now</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Rental Card 2 -->
+                    <article class="car-card">
+                        <div class="price-badge">$45<span>/day</span></div>
+                        <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?auto=format&fit=crop&w=500');"></div>
+                        <div class="card-body">
+                            <div class="card-meta">2019 • Manual • Petrol</div>
+                            <h3>Toyota Corolla Quest</h3>
+                            <p class="loc">📍 Bulawayo & Gweru</p>
+                            <div class="card-footer">
+                                <div class="comp-tag">CityDrive Solutions ✓</div>
+                                <button class="btn-outline-sm open-booking" data-car="Toyota Corolla">Book Now</button>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- RENTAL COMPANY PROFILES -->
+        <section class="companies section-padding" id="companies">
+            <div class="container">
+                <div class="text-center section-header">
+                    <h2>Verified Rental Partners</h2>
+                    <p>We only work with registered companies that pass Roy's Security Audit.</p>
+                </div>
+                <div class="company-grid">
+                    <div class="company-card">
+                        <img src="https://via.placeholder.com/60" alt="Logo">
+                        <h4>Elite Rentals Zim</h4>
+                        <div class="rating">⭐⭐⭐⭐⭐ (120+ Reviews)</div>
+                        <p>Specializing in 4x4 SUVs for Diaspora visits. Full insurance covered.</p>
+                        <a href="#" class="view-profile">View Profile</a>
+                    </div>
+                    <div class="company-card">
+                        <img src="https://via.placeholder.com/60" alt="Logo">
+                        <h4>CityDrive Solutions</h4>
+                        <div class="rating">⭐⭐⭐⭐⭐ (85+ Reviews)</div>
+                        <p>Economy cars and airport transfers in Harare & Bulawayo.</p>
+                        <a href="#" class="view-profile">View Profile</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT & BOOKING REQUEST -->
+        <section class="contact section-padding" id="contact">
+            <div class="container contact-grid">
+                <div class="contact-info">
+                    <h2>Request a Secure Booking</h2>
+                    <p>Not sure which car to pick? Tell us your dates and requirements, and our security team will coordinate a safe rental for you.</p>
+                    <div class="contact-methods">
+                        <div class="method"><span>📧</span> support@zimsafeauto.com</div>
+                        <div class="method"><span>📱</span> +263 770 000 000 (WhatsApp)</div>
+                    </div>
+                </div>
+                <div class="booking-form-card">
+                    <form class="pro-form" id="bookingForm">
+                        <div class="form-row">
+                            <input type="text" placeholder="Full Name" required>
+                            <input type="email" placeholder="Email (Diaspora Support)" required>
+                        </div>
+                        <select id="selectedCar">
+                            <option value="">Select Vehicle (Optional)</option>
+                            <option>Toyota Fortuner</option>
+                            <option>Toyota Corolla</option>
+                            <option>Ford Ranger</option>
+                        </select>
+                        <div class="form-row">
+                            <input type="text" onfocus="(this.type='date')" placeholder="Pick-up Date">
+                            <input type="text" onfocus="(this.type='date')" placeholder="Return Date">
+                        </div>
+                        <textarea placeholder="Special instructions (e.g. Need driver, Airport pickup time)" rows="4"></textarea>
+                        <button type="submit" class="btn-primary full-width">Submit Secure Request</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <div class="logo">🛡️ ZimSafe<span>Auto</span></div>
+                <p>Ensuring safety, trust, and document authenticity in Zimbabwe's automotive market.</p>
+                <p class="license">PI Agency License #4402</p>
+            </div>
+            <div class="footer-col">
+                <h4>Car Hire</h4>
+                <ul><li><a href="Reg.html">Mechanic</a></li>
+                <li></li><a href="Reg.html">Towing</a></li>
+                <li></li><a href="Reg.html">Car Rental</a>
+            </li>
+            </ul>
+            </div>
+            <div class="footer-col">
+              <ul>
+                    <li><a href="Reg.html">Book Now</a></li>
+                    <li><a href="contact.html">Contact via Platform</a></li>
+                     <li><a href="Mech.html">Mechanics</a></li>
+                    <li><a href="Tow.html">Towing</a></li>
+                     <li><a href="Car.html">Car Rental</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom text-center">
+            <p>&copy; 2026 ZimSafeAuto. Developed for Global Trust.</p>
+        </div>
+    </footer>
+
+    <script src="Car.js"></script>
+</body>
+</html>

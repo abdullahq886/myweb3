@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Join ZimSafeAuto | Secure Marketplace Registration</title>
+    <link rel="stylesheet" href="Reg.css">
+    <!-- Google Font: Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <main class="auth-container">
+        <!-- LEFT SIDE: Security Branding (Hidden on small mobile) -->
+        <section class="auth-visual hide-mobile">
+            <div class="visual-content">
+                <div class="logo-large">🛡️ ZimSafe<span>Auto</span></div>
+                <h1>Zimbabwe's Safest <br>Trade Network.</h1>
+                <p>Verify once. Trade forever. Join 10,000+ trusted members in our secure ecosystem managed by Roy's Security Team.</p>
+                
+                <div class="trust-badges">
+                    <div class="badge-item">✅ ID Verified Community</div>
+                    <div class="badge-item">✅ Secure Escrow Payments</div>
+                    <div class="badge-item">✅ Professional Investigation</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- RIGHT SIDE: Multi-step Registration -->
+        <section class="auth-form-area">
+            <div class="form-wrapper">
+                <header class="form-header">
+                    <a href="index.html" class="back-home">← Back to Home</a>
+                    <button id="themeToggle" class="theme-btn">🌙</button>
+                </header>
+
+                <div class="step-indicator">
+                    <span class="step active" id="step1Dot">1</span>
+                    <div class="line"></div>
+                    <span class="step" id="step2Dot">2</span>
+                </div>
+
+                <!-- STEP 1: Choose Account Type -->
+                <div id="step1" class="registration-step active">
+                    <h2>Choose Your Account Type</h2>
+                    <p>Select how you want to use the ZimSafeAuto platform.</p>
+
+                    <div class="role-grid">
+                        <div class="role-card" data-role="Buyer">
+                            <div class="role-icon">🛒</div>
+                            <div class="role-text">
+                                <h3>Buyer</h3>
+                                <p>I want to buy verified cars safely.</p>
+                            </div>
+                        </div>
+
+                        <div class="role-card" data-role="Seller">
+                            <div class="role-icon">💰</div>
+                            <div class="role-text">
+                                <h3>Seller</h3>
+                                <p>I want to sell my vehicle securely.</p>
+                            </div>
+                        </div>
+
+                        <div class="role-card" data-role="Mechanic">
+                            <div class="role-icon">🔧</div>
+                            <div class="role-text">
+                                <h3>Mechanic</h3>
+                                <p>I offer inspection & repair services.</p>
+                            </div>
+                        </div>
+
+                        <div class="role-card" data-role="Towing">
+                            <div class="role-icon">🚛</div>
+                            <div class="role-text">
+                                <h3>Towing Co.</h3>
+                                <p>I provide roadside recovery help.</p>
+                            </div>
+                        </div>
+
+                        <div class="role-card" data-role="Rental">
+                            <div class="role-icon">🔑</div>
+                            <div class="role-text">
+                                <h3>Car Rental</h3>
+                                <p>I have a fleet of cars for hire.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button class="btn-primary full-width" id="goToStep2" disabled>Continue to Details</button>
+                </div>
+
+                <!-- STEP 2: Account Details (Hidden initially) -->
+                <div id="step2" class="registration-step">
+                    <h2>Create Your <span id="displayRole">User</span> Account</h2>
+                    <p>Provide your legal details as shown on your ID.</p>
+
+                    <form id="mainRegisterForm">
+                        <div class="input-group">
+                            <label>Full Legal Name</label>
+                            <input type="text" placeholder="e.g., Tinashe Murwira" required>
+                        </div>
+                        <div class="input-group">
+                            <label>Email Address</label>
+                            <input type="email" placeholder="name@domain.com" required>
+                        </div>
+                        <div class="input-group">
+                            <label>WhatsApp Number</label>
+                            <input type="tel" placeholder="+263 7..." required>
+                        </div>
+                        <div class="input-group">
+                            <label>Password</label>
+                            <input type="password" placeholder="••••••••" required>
+                        </div>
+
+                        <div class="form-footer">
+                            <button type="button" class="btn-text" id="goBack">← Change Role</button>
+                            <button type="submit" class="btn-primary">Complete Registration</button>
+                        </div>
+                    </form>
+                </div>
+
+                <p class="auth-footer">Already have an account? <a href="login.html">Login here</a></p>
+            </div>
+            
+            <footer class="legal-footer">
+                PI Agency License #4402 | Managed by Roy's Security Team
+            </footer>
+        </section>
+    </main>
+
+    <script src="Reg.js"></script>
+</body>
+</html>

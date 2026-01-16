@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rental Manager | ZimSafeAuto Security</title>
+    <link rel="stylesheet" href="Card.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="dashboard-wrapper">
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+            <div class="sidebar-brand">
+                🛡️ ZimSafe<span>Auto</span>
+            </div>
+            <nav class="sidebar-menu">
+                <button class="menu-link active" data-tab="overview">📊 Overview</button>
+                <button class="menu-link" data-tab="my-fleet">🚘 My Rental Fleet</button>
+                <button class="menu-link" data-tab="inquiries">📅 Booking Inquiries <span class="badge-new">5</span></button>
+                <button class="menu-link" data-tab="messages">💬 Messages</button>
+                <button class="menu-link" data-tab="reviews">⭐ Reviews & Feedback</button>
+                <button class="menu-link" data-tab="profile">⚙️ Profile & Location</button>
+            </nav>
+            <div class="sidebar-footer">
+                <p class="license-tag">Fleet Audit #9920</p>
+                <a href="index.html" class="logout-btn">Logout</a>
+            </div>
+        </aside>
+
+        <!-- MAIN CONTENT -->
+        <main class="content-area">
+            <!-- Header -->
+            <header class="content-header">
+                <div class="header-info">
+                    <h2 id="tabTitle">Rental Overview</h2>
+                    <p>Company: <strong>Elite Rentals Zim ✓</strong></p>
+                </div>
+                <div class="header-actions">
+                    <button id="themeToggle" class="theme-btn">🌙</button>
+                    <div class="security-badge">🛡️ Vetted Provider</div>
+                </div>
+            </header>
+
+            <!-- T1: OVERVIEW -->
+            <div id="overview" class="tab-pane active">
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <h3>Active Rentals</h3>
+                        <p class="num">08</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>Total Fleet</h3>
+                        <p class="num">12</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>New Inquiries</h3>
+                        <p class="num">05</p>
+                    </div>
+                    <div class="stat-card revenue">
+                        <h3>Monthly Earnings</h3>
+                        <p class="num">$3,250</p>
+                    </div>
+                </div>
+
+                <div class="dashboard-alerts">
+                    <div class="alert-card card">
+                        <h3>🔔 Quick Action Required</h3>
+                        <p>You have <strong>3 new inquiries</strong> from Diaspora clients (UK & Canada) for December pickups.</p>
+                        <button class="btn-primary" onclick="switchTab('inquiries')">View Inquiries</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- T2: MY RENTAL FLEET -->
+            <div id="my-fleet" class="tab-pane">
+                <div class="fleet-header flex-between">
+                    <h3>Manage Inventory</h3>
+                    <button class="btn-primary">+ Add New Rental Car</button>
+                </div>
+                <div class="fleet-grid">
+                    <!-- Car 1 -->
+                    <div class="fleet-card card">
+                        <div class="car-img-placeholder"></div>
+                        <div class="car-info">
+                            <h4>2022 Toyota Fortuner</h4>
+                            <p>$85 / day</p>
+                            <span class="status-tag available">Available</span>
+                        </div>
+                        <div class="car-actions">
+                            <button class="btn-edit">Edit</button>
+                            <button class="btn-status">Mark Booked</button>
+                        </div>
+                    </div>
+                    <!-- Car 2 -->
+                    <div class="fleet-card card">
+                        <div class="car-img-placeholder"></div>
+                        <div class="car-info">
+                            <h4>2019 Toyota Corolla</h4>
+                            <p>$45 / day</p>
+                            <span class="status-tag rented">On Trip</span>
+                        </div>
+                        <div class="car-actions">
+                            <button class="btn-edit">Edit</button>
+                            <button class="btn-status">View GPS</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- T3: BOOKING INQUIRIES -->
+            <div id="inquiries" class="tab-pane">
+                <div class="table-container card">
+                    <table class="pro-table">
+                        <thead>
+                            <tr>
+                                <th>Client Name</th>
+                                <th>Vehicle</th>
+                                <th>Dates</th>
+                                <th>Status</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Farai M. (UK Based)</td>
+                                <td>Fortuner 2022</td>
+                                <td>Dec 20 - Jan 05</td>
+                                <td><span class="status-pending">Pending</span></td>
+                                <td>
+                                    <button class="btn-approve">Approve</button>
+                                    <button class="btn-reject">Reject</button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- T4: PROFILE MANAGEMENT -->
+            <div id="profile" class="tab-pane">
+                <div class="profile-card card">
+                    <h3>Company Verification Details</h3>
+                    <form class="pro-form">
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label>Registered Business Name</label>
+                                <input type="text" value="Elite Rentals Zimbabwe">
+                            </div>
+                            <div class="form-group">
+                                <label>Harare Hub Address</label>
+                                <input type="text" value="Harare International Airport">
+                            </div>
+                        </div>
+                        <div class="security-docs">
+                            <p>📋 Fleet Insurance Documents: <span class="verified">Verified ✅</span></p>
+                            <p>📋 ZRP Fleet Inspection: <span class="verified">Verified ✅</span></p>
+                        </div>
+                        <button type="button" class="btn-primary">Save Profile Changes</button>
+                    </form>
+                </div>
+            </div>
+
+        </main>
+    </div>
+
+    <script src="Card.js"></script>
+</body>
+</html>
