@@ -157,6 +157,8 @@ button:active,
 
 .message-area {
   position: relative; /* 👈 important */
+  width: 10px;
+  min-height: 10px;
 }
 
 .message-area textarea {
@@ -567,3 +569,331 @@ expand_less
         grid-template-columns: 1fr;
     }
 }
+
+
+
+To provide the most professional experience, I have designed a Service Directory Table. High-end business platforms use tables to show transparency, pricing, and specific vetting details clearly.
+
+In this version, the three services (Mechanic, Towing, Rental) are displayed individually in the Main Menu and categorized in a Premium Service Audit Table in the main panel.
+
+1. The Professional Implementation (index.html)
+code
+Html
+play_circle
+download
+content_copy
+expand_less
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZimSafeAuto | Zimbabwe's Professional Automotive Hub</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body class="dark-theme">
+
+    <!-- STICKY HEADER -->
+    <header class="header">
+        <div class="container nav-container">
+            <div class="logo">
+                <a href="index.html">🛡️ ZimSafe<span>Auto</span></a>
+            </div>
+            
+            <!-- PRIMARY NAVIGATION: Services clearly visible -->
+            <nav class="nav-links" id="navLinks">
+                <a href="index.html" class="active">Home</a>
+                <a href="Browse.html">Browse Cars</a>
+                <a href="Mech.html">Mechanics</a> <!-- Service 1 -->
+                <a href="Tow.html">Towing & Recovery</a> <!-- Service 2 -->
+                <a href="Car.html">Car Rentals</a> <!-- Service 3 -->
+                <a href="Dias.html">Diaspora</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button id="themeToggle" class="theme-btn">🌙</button>
+                <div class="auth-buttons hide-mobile">
+                    <a href="Login.html" class="btn-text">Login</a>
+                    <a href="Reg.html" class="btn-primary">Sell Car</a>
+                </div>
+                <button class="menu-icon" id="menuIcon">☰</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- HERO SECTION -->
+        <section class="hero">
+            <div class="container hero-grid">
+                <div class="hero-text">
+                    <span class="badge">Roy's Security & Private Investigation Vetted</span>
+                    <h1>Zimbabwe's Secure Automotive <span class="highlight">Ecosystem.</span></h1>
+                    <p>Verified sellers, certified mechanics, and secure recovery services—all managed under one professional security umbrella.</p>
+                    <div class="hero-stats">
+                        <div class="stat"><strong>1,400+</strong><span>Vetted Pros</span></div>
+                        <div class="stat"><strong>24/7</strong><span>Emergency Support</span></div>
+                    </div>
+                </div>
+
+                <!-- SEARCH COMPONENT -->
+                <div class="search-card">
+                    <form class="search-form">
+                        <div class="field">
+                            <label>Service Type</label>
+                            <select>
+                                <option>Buy a Car</option>
+                                <option>Hire a Mechanic</option>
+                                <option>Request a Tow</option>
+                                <option>Rent a Vehicle</option>
+                            </select>
+                        </div>
+                        <div class="field">
+                            <label>Location</label>
+                            <select><option>Harare</option><option>Bulawayo</option><option>Vic Falls</option></select>
+                        </div>
+                        <button type="submit" class="btn-search">Search Marketplace</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROFESSIONAL SERVICE DIRECTORY TABLE -->
+        <section class="services-table-section section-padding">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Professional Service Directory</h2>
+                    <p>Every provider in this table has passed Roy's Security ID and Document Audit.</p>
+                </div>
+
+                <div class="table-responsive">
+                    <table class="pro-service-table">
+                        <thead>
+                            <tr>
+                                <th>Category</th>
+                                <th>ZimSafe Verification Status</th>
+                                <th>Availability</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <!-- Service 1: Mechanic -->
+                            <tr>
+                                <td>
+                                    <div class="table-service-info">
+                                        <span class="s-icon">🔧</span>
+                                        <div>
+                                            <strong>Mechanic Services</strong>
+                                            <small>100-Point Pre-purchase Inspections</small>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td><span class="tag-verified">🛡️ ID & Certification Verified</span></td>
+                                <td>All Major Cities (Zim)</td>
+                                <td><a href="Mech.html" class="btn-table">Book Inspection</a></td>
+                            </tr>
+
+                            <!-- Service 2: Towing -->
+                            <tr class="highlight-row">
+                                <td>
+                                    <div class="table-service-info">
+                                        <span class="s-icon">🚨</span>
+                                        <div>
+                                            <strong>Towing & Roadside</strong>
+                                            <small>24/7 Emergency Breakdown Recovery</small>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td><span class="tag-verified">🛡️ Fleet & Driver Audited</span></td>
+                                <td class="text-orange"><strong>Instant Response</strong></td>
+                                <td><a href="Tow.html" class="btn-table btn-emergency">Call Recovery</a></td>
+                            </tr>
+
+                            <!-- Service 3: Rental -->
+                            <tr>
+                                <td>
+                                    <div class="table-service-info">
+                                        <span class="s-icon">🔑</span>
+                                        <div>
+                                            <strong>Car Rental Services</strong>
+                                            <small>Verified Fleet for Diaspora & Travel</small>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td><span class="tag-verified">🛡️ Insurance & ZRP Cleared</span></td>
+                                <td>Hubs: HRE, BUQ, VFA</td>
+                                <td><a href="Car.html" class="btn-table">Browse Fleet</a></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- TRUST PILLARS -->
+        <section class="features section-padding">
+            <div class="container feature-grid">
+                <div class="f-card">
+                    <div class="f-icon">🆔</div>
+                    <h3>ID Verification</h3>
+                    <p>We check every provider's National ID.</p>
+                </div>
+                <div class="f-card">
+                    <div class="f-icon">📄</div>
+                    <h3>Document Audit</h3>
+                    <p>Vehicle logbooks are cross-checked with records.</p>
+                </div>
+                <div class="f-card">
+                    <div class="f-icon">🛡️</div>
+                    <h3>Safe Zones</h3>
+                    <p>Secure CCTV hubs for safe handovers.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section class="pro-contact-section section-padding">
+            <div class="container contact-wrapper">
+                <div class="contact-info-panel">
+                    <span class="security-badge">🛡️ Security Support</span>
+                    <h2>Get in Touch</h2>
+                    <p>Roy's Investigation team is here to ensure you trade without fear.</p>
+                    <div class="action-buttons">
+                        <a href="Reg.html" class="btn-main-blue">👉 Book Verification</a>
+                        <a href="contact.html" class="btn-outline-white">📞 Secure Support</a>
+                    </div>
+                </div>
+                <div class="contact-form-panel">
+                    <form class="pro-contact-form">
+                        <h3>Secure Message</h3>
+                        <div class="input-row">
+                            <input type="text" placeholder="Full Name" required>
+                            <input type="email" placeholder="Email Address" required>
+                        </div>
+                        <textarea rows="4" placeholder="How can Roy's team help you?"></textarea>
+                        <button type="submit" class="btn-send-message">Send Message 🚀</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col about">
+                <div class="logo">🛡️ ZimSafe<span>Auto</span></div>
+                <p>The safest marketplace in Zimbabwe. Built on trust and professional investigation.</p>
+                <p class="license">PI License #4402</p>
+            </div>
+            <div class="footer-col">
+                <h4>Navigation</h4>
+                <ul>
+                    <li><a href="Mech.html">Mechanics</a></li>
+                    <li><a href="Tow.html">Towing</a></li>
+                    <li><a href="Car.html">Rentals</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <ul>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="How.html">How it Works</a></li>
+                    <li><a href="About.html">About Us</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+2. Professional Table Styles (style.css snippet)
+
+Add this to your CSS file to make the table look high-end:
+
+code
+CSS
+download
+content_copy
+expand_less
+/* --- PROFESSIONAL TABLE STYLES --- */
+.table-responsive {
+    overflow-x: auto;
+    margin-top: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.pro-service-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--card); /* Adapts to Dark/Light theme */
+    min-width: 800px;
+}
+
+.pro-service-table th {
+    background: var(--primary);
+    color: #ffffff;
+    text-align: left;
+    padding: 18px 25px;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.pro-service-table td {
+    padding: 20px 25px;
+    border-bottom: 1px solid var(--border);
+    vertical-align: middle;
+}
+
+.table-service-info {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.s-icon { font-size: 1.8rem; }
+
+.table-service-info strong { display: block; font-size: 1.1rem; color: var(--text); }
+.table-service-info small { color: #888; font-size: 0.8rem; }
+
+.tag-verified {
+    background: rgba(40, 167, 69, 0.1);
+    color: #28a745;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    border: 1px solid #28a745;
+}
+
+/* BUTTONS IN TABLE */
+.btn-table {
+    background: var(--primary);
+    color: white;
+    padding: 10px 18px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 0.85rem;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+.btn-emergency {
+    background: #e74c3c; /* Red for Towing */
+}
+
+/* Interaction: Blue on click */
+.btn-table:active {
+    background: #003d82;
+    transform: scale(0.96);
+}
+
+.highlight-row {
+    background: rgba(0, 86, 179, 0.02);
+}
+
+.text-orange { color: #f39c12; }
